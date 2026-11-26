@@ -6,8 +6,13 @@ import { books } from "./data/books.js";
 import { pens } from "./data/pens.js";
 
 const MyButton = ()=>{
+  let count = 1;
+  const handleSubmit =()=>{
+    alert("Button Clicked ${count} times")
+    count++;
+  }
   return(
-    <button className="bg-black text-white rounded-md text-xl m-4 px-4 py-2">Submit</button>
+    <button className="bg-black text-white rounded-md text-xl m-4 px-4 py-2" onClick={handleSubmit}>Submit</button>
   )
 }
 
