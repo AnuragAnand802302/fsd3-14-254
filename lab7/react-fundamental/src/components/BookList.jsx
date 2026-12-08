@@ -1,5 +1,5 @@
 import Book from "./Book";
-import {books} from '../data.js'
+import {books} from '../Data/data.js'
 
 function BookList() {
   return (
