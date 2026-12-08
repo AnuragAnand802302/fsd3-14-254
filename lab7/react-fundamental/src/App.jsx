@@ -1,22 +1,24 @@
 // import BookList from "./components/BookList";
 
-import { useState } from "react";
+import MyButton from "./components/MyButton";
+import Clicker from "./components/Clicker";
+import Products from "./components/Products";
 
 
 export default function App() {
-  const [counter, setCounter] = useState(10);
-  // let counter = 1;
-  function handleClick (){
-    // counter++;
-    setCounter(counter+1);
-    console.log('Counter: ', counter);
-  }
+  
   return (
     <>
         <h1>HELLO REACT</h1>
         {/* <BookList /> */}
-        <h2>Counter: {counter}</h2>
-        <button onClick={handleClick}>Click me</button>
+        {/* <h2>Counter: {counter}</h2>
+        <button onClick={handleClick}>Click me</button> */}
+        {/* <MyButton />
+        <MyButton />
+        <MyButton />
+        <MyButton />
+        <Clicker /> */}
+        <Products/>
     </>
   );
 }
