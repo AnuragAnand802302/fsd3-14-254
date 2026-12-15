@@ -17,7 +17,7 @@ const Products = () => {
     },[])
   return (
     <>
-        <h1>toatal {products.total} Products Found</h1>
+        <h1>total {products.total} Products Found</h1>
         {
             
         }
