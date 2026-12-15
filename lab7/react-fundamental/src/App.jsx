@@ -3,6 +3,8 @@
 import MyButton from "./components/MyButton";
 import Clicker from "./components/Clicker";
 import Products from "./components/Products";
+import Products19 from "./components/Products19";
+
 
 
 export default function App() {
@@ -18,7 +20,8 @@ export default function App() {
         <MyButton />
         <MyButton />
         <Clicker /> */}
-        <Products/>
+        {/* <Products/> */}
+        <Products19/>
     </>
   );
 }
