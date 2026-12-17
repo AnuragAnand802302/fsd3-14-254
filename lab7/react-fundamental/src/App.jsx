@@ -5,6 +5,7 @@ import Clicker from "./components/Clicker";
 import Products from "./components/Products";
 import Products19 from "./components/Products19";
 import Login from "./components/Login";
+import Login19 from "./components/Login19";
 
 
 
@@ -23,7 +24,9 @@ export default function App() {
         <Clicker /> */}
         {/* <Products/> */}
         {/* <Products19/> */}
-        <Login />
+        {/* <Login /> */}
+        <Login19 />
+        
     </>
   );
 }
